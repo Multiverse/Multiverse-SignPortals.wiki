@@ -1,0 +1,1 @@
+TODO: Write How to use the plugin. It's in Alpha right now, so yea... documentation is on the todo.
