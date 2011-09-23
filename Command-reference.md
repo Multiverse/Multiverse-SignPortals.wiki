@@ -1,4 +1,4 @@
-# Multiverse-SignPortals Command Reference
+# Command Reference
 
 If you're looking for the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki/Command-Reference), [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 ### Looking for just the permissions? 
