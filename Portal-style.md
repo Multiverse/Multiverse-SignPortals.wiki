@@ -1,10 +1,11 @@
 ## Introduction
-Portals can to go ANY [Multiverse destination](https://github.com/Herocraft/Multiverse-Core/wiki/Destinations).
+Portal Style SignPortals can to go ANY [Multiverse destination](https://github.com/Herocraft/Multiverse-Core/wiki/Destinations).
 
 ## Step 1
 Give yourself `multiverse.signportal.create`
 
-## Step 2 - Make a Nether Portal
+## Step 2
+Make a Nether Portal
 [[images/make_portal.png]]
 
 ## Step 3a
@@ -12,7 +13,7 @@ Place a sign somewhere one block around from the portal similar to the format be
 [[images/create_portal.png]]
 
 ## Step 3b
-If your `[mv]` turns green, continue to step 4. If it turns red, re-read step one and do that.
+If your `[mv]` turns green, continue to step 4. If it [[turns red|invalid-signportal]], re-read step 1 and do that.
 [[images/invalid_portal.png]]
 
 ## Step 4
