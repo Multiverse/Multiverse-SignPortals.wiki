@@ -1,7 +1,7 @@
 # The Multiverse-SignPortals Wiki
 
 <center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
-# <center><span style="font-size:30px;font-weight:bold">[Core](https://github.com/Herocraft/Multiverse-Core/wiki) | [Portals](https://github.com/Herocraft/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki) | SignPortals</font></center>
+# <center><span style="font-size:30px;font-weight:bold">[Core](https://github.com/Multiverse/Multiverse-Core/wiki) | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | SignPortals</font></center>
 
 
 
