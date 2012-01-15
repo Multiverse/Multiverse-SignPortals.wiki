@@ -14,3 +14,4 @@
 ## Advanced
 
  * A Complete [[Command Reference]]
+ * [[Big-list-o-permissions]] 
