@@ -11,6 +11,8 @@
  * Using [[Vanilla Nether Portals with Sign Portals|Portal-Style]]
  * Using [[Signs as Portals Directly|Sign-Style]]
 
+---
+
 ## Advanced
 
  * A Complete [[Command Reference]]
