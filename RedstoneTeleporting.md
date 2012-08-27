@@ -23,6 +23,7 @@ then the option for the direction of the cuboid:
 * SOUTH - cuboid south of the sign, including the sign's x position in the north side
 * EAST - cuboid east of the sign, including the sign's z position in the west side
 * WEST - cuboid west of the sign, including the sign's z position in the east side
+(Not entering this optional part will cause the cuboid to be centered on the sign)
 
 Finally, end the line with a ```]```
 
