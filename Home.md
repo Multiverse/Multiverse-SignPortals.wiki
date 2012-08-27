@@ -10,7 +10,7 @@
  * Installing [[Multiverse-SignPortals|Installing-Sign-Portals]]
  * Using [[Vanilla Nether Portals with Sign Portals|Portal-Style]]
  * Using [[Signs as Portals Directly|Sign-Style]]
-* Using [[Signs to teleport entities in an area|RedstoneTeleporting]]
+ * Using [[Signs to teleport entities in an area|RedstoneTeleporting]]
 
 ## Advanced
  * A Complete [[Command Reference]]
