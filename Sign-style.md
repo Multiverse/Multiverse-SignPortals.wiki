@@ -5,7 +5,7 @@ Sign Style SignPortals can to go ANY [Multiverse destination](https://github.com
 Give yourself `multiverse.signportal.create`
 
 ## Step 2
-Place A sign. Type text in the same format as this:
+Place A sign. Type text in the same format as this (make sure [mv] is on second line of the sign and gamemode is on the third):
 [[images/create_sign.png]]
 
 ## Step 3
