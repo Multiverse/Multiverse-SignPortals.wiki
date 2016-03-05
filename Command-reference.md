@@ -4,7 +4,7 @@ If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiv
 ### Looking for just the permissions? 
 [[Big List O Permissions]]?
 
-## <a name="top" href="#wiki-top">•</a>Index
+## Index
 There are currently no commands for Multiverse-SignPortals, but there are 2 permissions:
 
 `multiverse.signportal.validate` which allows a player to turn invalid/legacy signs into valid new ones.   
